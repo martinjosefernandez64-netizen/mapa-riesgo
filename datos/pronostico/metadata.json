@@ -1,6 +1,6 @@
 {
-  "fecha_emision": "2026-12-12T09:13:50.988195+00:00",
-  "corrida_wrf": "2026-12-12 06 UTC",
+  "fecha_emision": "2026-12-12T22:50:36.404590+00:00",
+  "corrida_wrf": "2026-12-12 12 UTC",
   "variable": "Precipitación acumulada",
   "unidad": "mm",
   "bounds": [
@@ -18,22 +18,22 @@
   "capas": {
     "total": {
       "label": "Total 72h",
-      "max_mm": 8.868887901306152
+      "max_mm": 23.67806053161621
     },
     "dia1": {
       "label": "Día 1 (0-24h)",
-      "max_mm": 8.868887901306152
+      "max_mm": 23.67806053161621
     },
     "dia2": {
       "label": "Día 2 (24-48h)",
-      "max_mm": 0.36639317870140076
+      "max_mm": 0.6720010042190552
     },
     "dia3": {
       "label": "Día 3 (48-72h)",
       "max_mm": 0.0
     }
   },
-  "max_mm": 8.868887901306152,
+  "max_mm": 23.67806053161621,
   "escala": [
     {
       "min": 0,
